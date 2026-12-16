@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: akasec-ctf
+name: Akasec
+country: MA
+organizer:
+  name: 1337 KH
+  website: https://www.1337.ma/
+website: https://ctf.akasec.club/
+description: Akasec is a capture-the-flag competition organised by 1337 KH. The archive contains 1 edition(s), from 2024 to 2024.
+metadata:
+  established_year: 2024
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1047/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2222
+  url: https://ctftime.org/event/2222/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Akasec
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

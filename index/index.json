@@ -5,368 +5,368 @@
         {
           "divisions": [],
           "name": "Akasec 2024",
-          "path": "competitions/akasec/2024",
+          "path": "competitions/akasec-ctf/2024",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "akasec-2024-main-crypto-001",
+                  "id": "akasec-ctf-2024-main-crypto-001",
                   "name": "BOSS_LEVEL",
-                  "path": "competitions/akasec/2024/rounds/main/crypto/001-boss-level",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/crypto/001-boss-level",
                   "slug": "001-boss-level"
                 },
                 {
                   "category": "crypto",
-                  "id": "akasec-2024-main-crypto-002",
+                  "id": "akasec-ctf-2024-main-crypto-002",
                   "name": "DODOLOUF",
-                  "path": "competitions/akasec/2024/rounds/main/crypto/002-dodolouf",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/crypto/002-dodolouf",
                   "slug": "002-dodolouf"
                 },
                 {
                   "category": "crypto",
-                  "id": "akasec-2024-main-crypto-003",
+                  "id": "akasec-ctf-2024-main-crypto-003",
                   "name": "GCL",
-                  "path": "competitions/akasec/2024/rounds/main/crypto/003-gcl",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/crypto/003-gcl",
                   "slug": "003-gcl"
                 },
                 {
                   "category": "crypto",
-                  "id": "akasec-2024-main-crypto-004",
+                  "id": "akasec-ctf-2024-main-crypto-004",
                   "name": "Lost",
-                  "path": "competitions/akasec/2024/rounds/main/crypto/004-lost",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/crypto/004-lost",
                   "slug": "004-lost"
                 },
                 {
                   "category": "crypto",
-                  "id": "akasec-2024-main-crypto-005",
+                  "id": "akasec-ctf-2024-main-crypto-005",
                   "name": "My_Calculus_Lab",
-                  "path": "competitions/akasec/2024/rounds/main/crypto/005-my-calculus-lab",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/crypto/005-my-calculus-lab",
                   "slug": "005-my-calculus-lab"
                 },
                 {
                   "category": "crypto",
-                  "id": "akasec-2024-main-crypto-006",
+                  "id": "akasec-ctf-2024-main-crypto-006",
                   "name": "Power_Over_All",
-                  "path": "competitions/akasec/2024/rounds/main/crypto/006-power-over-all",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/crypto/006-power-over-all",
                   "slug": "006-power-over-all"
                 },
                 {
                   "category": "crypto",
-                  "id": "akasec-2024-main-crypto-007",
+                  "id": "akasec-ctf-2024-main-crypto-007",
                   "name": "Twin",
-                  "path": "competitions/akasec/2024/rounds/main/crypto/007-twin",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/crypto/007-twin",
                   "slug": "007-twin"
                 },
                 {
                   "category": "forensics",
-                  "id": "akasec-2024-main-forensics-001",
+                  "id": "akasec-ctf-2024-main-forensics-001",
                   "name": "saveme",
-                  "path": "competitions/akasec/2024/rounds/main/forensics/001-saveme",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/forensics/001-saveme",
                   "slug": "001-saveme"
                 },
                 {
                   "category": "hardware",
-                  "id": "akasec-2024-main-hardware-001",
+                  "id": "akasec-ctf-2024-main-hardware-001",
                   "name": "Alien_Circuit",
-                  "path": "competitions/akasec/2024/rounds/main/hardware/001-alien-circuit",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/hardware/001-alien-circuit",
                   "slug": "001-alien-circuit"
                 },
                 {
                   "category": "misc",
-                  "id": "akasec-2024-main-misc-001",
+                  "id": "akasec-ctf-2024-main-misc-001",
                   "name": "Flag_Checker",
-                  "path": "competitions/akasec/2024/rounds/main/misc/001-flag-checker",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/misc/001-flag-checker",
                   "slug": "001-flag-checker"
                 },
                 {
                   "category": "misc",
-                  "id": "akasec-2024-main-misc-002",
+                  "id": "akasec-ctf-2024-main-misc-002",
                   "name": "Matry_Steg_oshka",
-                  "path": "competitions/akasec/2024/rounds/main/misc/002-matry-steg-oshka",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/misc/002-matry-steg-oshka",
                   "slug": "002-matry-steg-oshka"
                 },
                 {
                   "category": "misc",
-                  "id": "akasec-2024-main-misc-003",
+                  "id": "akasec-ctf-2024-main-misc-003",
                   "name": "format",
-                  "path": "competitions/akasec/2024/rounds/main/misc/003-format",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/misc/003-format",
                   "slug": "003-format"
                 },
                 {
                   "category": "misc",
-                  "id": "akasec-2024-main-misc-004",
+                  "id": "akasec-ctf-2024-main-misc-004",
                   "name": "pyJail",
-                  "path": "competitions/akasec/2024/rounds/main/misc/004-pyjail",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/misc/004-pyjail",
                   "slug": "004-pyjail"
                 },
                 {
                   "category": "pwn",
-                  "id": "akasec-2024-main-pwn-001",
+                  "id": "akasec-ctf-2024-main-pwn-001",
                   "name": "Bad_trip",
-                  "path": "competitions/akasec/2024/rounds/main/pwn/001-bad-trip",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/pwn/001-bad-trip",
                   "slug": "001-bad-trip"
                 },
                 {
                   "category": "pwn",
-                  "id": "akasec-2024-main-pwn-002",
+                  "id": "akasec-ctf-2024-main-pwn-002",
                   "name": "Bytecode",
-                  "path": "competitions/akasec/2024/rounds/main/pwn/002-bytecode",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/pwn/002-bytecode",
                   "slug": "002-bytecode"
                 },
                 {
                   "category": "pwn",
-                  "id": "akasec-2024-main-pwn-003",
+                  "id": "akasec-ctf-2024-main-pwn-003",
                   "name": "Good_trip",
-                  "path": "competitions/akasec/2024/rounds/main/pwn/003-good-trip",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/pwn/003-good-trip",
                   "slug": "003-good-trip"
                 },
                 {
                   "category": "pwn",
-                  "id": "akasec-2024-main-pwn-004",
+                  "id": "akasec-ctf-2024-main-pwn-004",
                   "name": "Warmup",
-                  "path": "competitions/akasec/2024/rounds/main/pwn/004-warmup",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/pwn/004-warmup",
                   "slug": "004-warmup"
                 },
                 {
                   "category": "pwn",
-                  "id": "akasec-2024-main-pwn-005",
+                  "id": "akasec-ctf-2024-main-pwn-005",
                   "name": "Zop",
-                  "path": "competitions/akasec/2024/rounds/main/pwn/005-zop",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/pwn/005-zop",
                   "slug": "005-zop"
                 },
                 {
                   "category": "pwn",
-                  "id": "akasec-2024-main-pwn-006",
+                  "id": "akasec-ctf-2024-main-pwn-006",
                   "name": "the_absolute_horror_of_the_trip",
-                  "path": "competitions/akasec/2024/rounds/main/pwn/006-the-absolute-horror-of-the-trip",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/pwn/006-the-absolute-horror-of-the-trip",
                   "slug": "006-the-absolute-horror-of-the-trip"
                 },
                 {
                   "category": "pwn",
-                  "id": "akasec-2024-main-pwn-007",
+                  "id": "akasec-ctf-2024-main-pwn-007",
                   "name": "yapping",
-                  "path": "competitions/akasec/2024/rounds/main/pwn/007-yapping",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/pwn/007-yapping",
                   "slug": "007-yapping"
                 },
                 {
                   "category": "rev",
-                  "id": "akasec-2024-main-rev-001",
+                  "id": "akasec-ctf-2024-main-rev-001",
                   "name": "Grip",
-                  "path": "competitions/akasec/2024/rounds/main/rev/001-grip",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/rev/001-grip",
                   "slug": "001-grip"
                 },
                 {
                   "category": "rev",
-                  "id": "akasec-2024-main-rev-002",
+                  "id": "akasec-ctf-2024-main-rev-002",
                   "name": "Mips",
-                  "path": "competitions/akasec/2024/rounds/main/rev/002-mips",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/rev/002-mips",
                   "slug": "002-mips"
                 },
                 {
                   "category": "rev",
-                  "id": "akasec-2024-main-rev-003",
+                  "id": "akasec-ctf-2024-main-rev-003",
                   "name": "Orgalorg",
-                  "path": "competitions/akasec/2024/rounds/main/rev/003-orgalorg",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/rev/003-orgalorg",
                   "slug": "003-orgalorg"
                 },
                 {
                   "category": "rev",
-                  "id": "akasec-2024-main-rev-004",
+                  "id": "akasec-ctf-2024-main-rev-004",
                   "name": "Packeta",
-                  "path": "competitions/akasec/2024/rounds/main/rev/004-packeta",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/rev/004-packeta",
                   "slug": "004-packeta"
                 },
                 {
                   "category": "rev",
-                  "id": "akasec-2024-main-rev-005",
+                  "id": "akasec-ctf-2024-main-rev-005",
                   "name": "Paranoia",
-                  "path": "competitions/akasec/2024/rounds/main/rev/005-paranoia",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/rev/005-paranoia",
                   "slug": "005-paranoia"
                 },
                 {
                   "category": "rev",
-                  "id": "akasec-2024-main-rev-006",
+                  "id": "akasec-ctf-2024-main-rev-006",
                   "name": "Risks",
-                  "path": "competitions/akasec/2024/rounds/main/rev/006-risks",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/rev/006-risks",
                   "slug": "006-risks"
                 },
                 {
                   "category": "rev",
-                  "id": "akasec-2024-main-rev-007",
+                  "id": "akasec-ctf-2024-main-rev-007",
                   "name": "Sperm_Rev",
-                  "path": "competitions/akasec/2024/rounds/main/rev/007-sperm-rev",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/rev/007-sperm-rev",
                   "slug": "007-sperm-rev"
                 },
                 {
                   "category": "web",
-                  "id": "akasec-2024-main-web-001",
+                  "id": "akasec-ctf-2024-main-web-001",
                   "name": "HackerCommunity",
-                  "path": "competitions/akasec/2024/rounds/main/web/001-hackercommunity",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/web/001-hackercommunity",
                   "slug": "001-hackercommunity"
                 },
                 {
                   "category": "web",
-                  "id": "akasec-2024-main-web-002",
+                  "id": "akasec-ctf-2024-main-web-002",
                   "name": "HackerNickName",
-                  "path": "competitions/akasec/2024/rounds/main/web/002-hackernickname",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/web/002-hackernickname",
                   "slug": "002-hackernickname"
                 },
                 {
                   "category": "web",
-                  "id": "akasec-2024-main-web-003",
+                  "id": "akasec-ctf-2024-main-web-003",
                   "name": "Proxy_For_Life",
-                  "path": "competitions/akasec/2024/rounds/main/web/003-proxy-for-life",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/web/003-proxy-for-life",
                   "slug": "003-proxy-for-life"
                 },
                 {
                   "category": "web",
-                  "id": "akasec-2024-main-web-004",
+                  "id": "akasec-ctf-2024-main-web-004",
                   "name": "Rusty_Road",
-                  "path": "competitions/akasec/2024/rounds/main/web/004-rusty-road",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/web/004-rusty-road",
                   "slug": "004-rusty-road"
                 },
                 {
                   "category": "web",
-                  "id": "akasec-2024-main-web-005",
+                  "id": "akasec-ctf-2024-main-web-005",
                   "name": "Upload",
-                  "path": "competitions/akasec/2024/rounds/main/web/005-upload",
+                  "path": "competitions/akasec-ctf/2024/rounds/main/web/005-upload",
                   "slug": "005-upload"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/akasec/2024/rounds/main"
+              "path": "competitions/akasec-ctf/2024/rounds/main"
             }
           ],
           "year": 2024
         }
       ],
-      "id": "akasec",
+      "id": "akasec-ctf",
       "name": "Akasec",
-      "path": "competitions/akasec"
+      "path": "competitions/akasec-ctf"
     },
     {
       "editions": [
         {
           "divisions": [],
           "name": "OFPPT 2022",
-          "path": "competitions/ofppt/2022",
+          "path": "competitions/ofppt-ctf/2022",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "ofppt-2022-main-crypto-001",
+                  "id": "ofppt-ctf-2022-main-crypto-001",
                   "name": "MeetMeInMiddle",
-                  "path": "competitions/ofppt/2022/rounds/main/crypto/001-meetmeinmiddle",
+                  "path": "competitions/ofppt-ctf/2022/rounds/main/crypto/001-meetmeinmiddle",
                   "slug": "001-meetmeinmiddle"
                 },
                 {
                   "category": "crypto",
-                  "id": "ofppt-2022-main-crypto-002",
+                  "id": "ofppt-ctf-2022-main-crypto-002",
                   "name": "RSAMod",
-                  "path": "competitions/ofppt/2022/rounds/main/crypto/002-rsamod",
+                  "path": "competitions/ofppt-ctf/2022/rounds/main/crypto/002-rsamod",
                   "slug": "002-rsamod"
                 },
                 {
                   "category": "crypto",
-                  "id": "ofppt-2022-main-crypto-003",
+                  "id": "ofppt-ctf-2022-main-crypto-003",
                   "name": "RSASmall",
-                  "path": "competitions/ofppt/2022/rounds/main/crypto/003-rsasmall",
+                  "path": "competitions/ofppt-ctf/2022/rounds/main/crypto/003-rsasmall",
                   "slug": "003-rsasmall"
                 },
                 {
                   "category": "crypto",
-                  "id": "ofppt-2022-main-crypto-004",
+                  "id": "ofppt-ctf-2022-main-crypto-004",
                   "name": "XOR",
-                  "path": "competitions/ofppt/2022/rounds/main/crypto/004-xor",
+                  "path": "competitions/ofppt-ctf/2022/rounds/main/crypto/004-xor",
                   "slug": "004-xor"
                 },
                 {
                   "category": "pwn",
-                  "id": "ofppt-2022-main-pwn-001",
+                  "id": "ofppt-ctf-2022-main-pwn-001",
                   "name": "Creds",
-                  "path": "competitions/ofppt/2022/rounds/main/pwn/001-creds",
+                  "path": "competitions/ofppt-ctf/2022/rounds/main/pwn/001-creds",
                   "slug": "001-creds"
                 },
                 {
                   "category": "pwn",
-                  "id": "ofppt-2022-main-pwn-002",
+                  "id": "ofppt-ctf-2022-main-pwn-002",
                   "name": "UnsecurePassword",
-                  "path": "competitions/ofppt/2022/rounds/main/pwn/002-unsecurepassword",
+                  "path": "competitions/ofppt-ctf/2022/rounds/main/pwn/002-unsecurepassword",
                   "slug": "002-unsecurepassword"
                 },
                 {
                   "category": "pwn",
-                  "id": "ofppt-2022-main-pwn-003",
+                  "id": "ofppt-ctf-2022-main-pwn-003",
                   "name": "trickster",
-                  "path": "competitions/ofppt/2022/rounds/main/pwn/003-trickster",
+                  "path": "competitions/ofppt-ctf/2022/rounds/main/pwn/003-trickster",
                   "slug": "003-trickster"
                 },
                 {
                   "category": "rev",
-                  "id": "ofppt-2022-main-rev-001",
+                  "id": "ofppt-ctf-2022-main-rev-001",
                   "name": "Decompile",
-                  "path": "competitions/ofppt/2022/rounds/main/rev/001-decompile",
+                  "path": "competitions/ofppt-ctf/2022/rounds/main/rev/001-decompile",
                   "slug": "001-decompile"
                 },
                 {
                   "category": "rev",
-                  "id": "ofppt-2022-main-rev-002",
+                  "id": "ofppt-ctf-2022-main-rev-002",
                   "name": "Esoteric",
-                  "path": "competitions/ofppt/2022/rounds/main/rev/002-esoteric",
+                  "path": "competitions/ofppt-ctf/2022/rounds/main/rev/002-esoteric",
                   "slug": "002-esoteric"
                 },
                 {
                   "category": "rev",
-                  "id": "ofppt-2022-main-rev-003",
+                  "id": "ofppt-ctf-2022-main-rev-003",
                   "name": "Pascal",
-                  "path": "competitions/ofppt/2022/rounds/main/rev/003-pascal",
+                  "path": "competitions/ofppt-ctf/2022/rounds/main/rev/003-pascal",
                   "slug": "003-pascal"
                 },
                 {
                   "category": "rev",
-                  "id": "ofppt-2022-main-rev-004",
+                  "id": "ofppt-ctf-2022-main-rev-004",
                   "name": "Unicode",
-                  "path": "competitions/ofppt/2022/rounds/main/rev/004-unicode",
+                  "path": "competitions/ofppt-ctf/2022/rounds/main/rev/004-unicode",
                   "slug": "004-unicode"
                 },
                 {
                   "category": "web",
-                  "id": "ofppt-2022-main-web-001",
+                  "id": "ofppt-ctf-2022-main-web-001",
                   "name": "Dm-LevelMedium",
-                  "path": "competitions/ofppt/2022/rounds/main/web/001-dm-levelmedium",
+                  "path": "competitions/ofppt-ctf/2022/rounds/main/web/001-dm-levelmedium",
                   "slug": "001-dm-levelmedium"
                 },
                 {
                   "category": "web",
-                  "id": "ofppt-2022-main-web-002",
+                  "id": "ofppt-ctf-2022-main-web-002",
                   "name": "Logs",
-                  "path": "competitions/ofppt/2022/rounds/main/web/002-logs",
+                  "path": "competitions/ofppt-ctf/2022/rounds/main/web/002-logs",
                   "slug": "002-logs"
                 },
                 {
                   "category": "web",
-                  "id": "ofppt-2022-main-web-003",
+                  "id": "ofppt-ctf-2022-main-web-003",
                   "name": "library",
-                  "path": "competitions/ofppt/2022/rounds/main/web/003-library",
+                  "path": "competitions/ofppt-ctf/2022/rounds/main/web/003-library",
                   "slug": "003-library"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/ofppt/2022/rounds/main"
+              "path": "competitions/ofppt-ctf/2022/rounds/main"
             }
           ],
           "year": 2022
         }
       ],
-      "id": "ofppt",
+      "id": "ofppt-ctf",
       "name": "OFPPT",
-      "path": "competitions/ofppt"
+      "path": "competitions/ofppt-ctf"
     }
   ],
   "schema_version": "1.0"
